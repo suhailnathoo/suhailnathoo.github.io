@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suhail Nathoo | Mechanical Engineer</title>
-<meta name="description" content="Portfolio of Suhail Nathoo, mechanical engineering graduate: CAD, FEA and CFD projects.">
+<title>Your Name | Mechanical Engineer</title>
+<meta name="description" content="Portfolio of Your Name, mechanical engineering graduate: CAD, FEA and CFD projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
@@ -80,7 +80,7 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .card p{color:var(--muted);font-size:.98rem;margin-bottom:12px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 14px;padding:0}
 .tags li{border:1px solid var(--line);padding:2px 9px;font-size:.85rem;color:var(--muted)}
-.card a.link{margin-top:auto;font-weight:600;color:var(--accent)}
+.card .link{background:none;border:0;padding:0;font:inherit;text-align:left;cursor:pointer;margin-top:auto;font-weight:600;color:var(--accent)}
 .card.soon{border-style:dashed;background:transparent}
 .card.soon .body{justify-content:center;min-height:220px}
 
@@ -99,13 +99,37 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   .profile{gap:28px}
   .nav ul{gap:14px}
 }
+
+/* slider */
+.slider{position:relative;aspect-ratio:16/10;border-bottom:1px solid var(--line);background:var(--paper)}
+.slides{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.slides::-webkit-scrollbar{display:none}
+.slides>*{flex:0 0 100%;width:100%;height:100%;scroll-snap-align:center;object-fit:cover;display:block}
+.ph{display:grid;place-items:center;color:var(--muted);font-size:.9rem;background:
+  linear-gradient(var(--line) 1px,transparent 1px) 0 0/24px 24px,
+  linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/24px 24px,var(--paper)}
+.sbtn{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border:1px solid var(--ink);background:var(--surface);color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer}
+.sbtn.prev{left:8px}.sbtn.next{right:8px}
+.sbtn:hover{background:var(--ink);color:var(--paper)}
+.count{position:absolute;right:8px;bottom:8px;background:var(--surface);border:1px solid var(--line);padding:1px 8px;font-size:.8rem}
+/* modal */
+dialog{width:min(780px,94vw);max-height:90vh;overflow:auto;padding:0;border:2px solid var(--ink);background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:rgba(10,18,24,.6)}
+body:has(dialog[open]){overflow:hidden}
+.m-close{position:sticky;top:0;float:right;z-index:3;margin:10px;padding:6px 14px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);font:600 1rem var(--body);cursor:pointer}
+.m-close:hover{background:var(--ink);color:var(--paper)}
+.m-body{padding:24px 28px 32px}
+.m-body h4{font-family:var(--head);font-size:2.1rem;font-weight:600;margin:0 0 8px}
+.m-body h5{font-family:var(--head);font-size:1.3rem;margin:20px 0 4px}
+.m-body p{color:var(--muted)}
+.m-body a{color:var(--accent);font-weight:600}
 </style>
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top">Suhail Nathoo</a>
+    <a class="logo" href="#top">Your Name</a>
     <nav aria-label="Main"><ul>
       <li><a href="#profile">Profile</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -121,7 +145,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   <div class="hero">
     <div class="sheet">
       <div class="main">
-        <h1>Suhail Nathoo</h1>
+        <h1>Your Name</h1>
         <div class="role">Mechanical Engineering Graduate</div>
         <p>I design, simulate and test mechanical systems. Replace this line with one sentence on the kind of role you want, for example: "Looking for graduate roles in product design and structural analysis."</p>
         <div class="cta">
@@ -131,10 +155,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       </div>
       <div class="block">
         <div><small>Degree</small><b>BEng / MEng Mechanical Engineering</b></div>
-        <div><small>University</small><b>Aston University, 2026</b></div>
+        <div><small>University</small><b>Your University, 2026</b></div>
         <div><small>Location</small><b>Birmingham, UK</b></div>
-        <div><small>Software</small><b>CAD, FEA, Matlab/Simulink, Data Analytics</b></div>
-        <div><small>Status</small><b>Open to entry level roles</b></div>
+        <div><small>Software</small><b>SolidWorks, ANSYS, OpenFOAM</b></div>
+        <div><small>Status</small><b>Open to graduate roles</b></div>
       </div>
     </div>
   </div>
@@ -164,39 +188,71 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       <div class="grid">
         <!-- Copy this card for each CAD project. Swap the .thumb contents for: <img src="images/cad-1.jpg" alt="Describe the image"> -->
         <article class="card">
-          <div class="thumb">Add image: images/cad-1.jpg</div>
+          <!-- Swap each .ph for: <img src="images/cad-1-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/cad-1-a.jpg</div><div class="ph">Image 2: images/cad-1-b.jpg</div><div class="ph">Image 3: images/cad-1-c.jpg</div></div></div>
           <div class="body">
             <h4>CAD project 1</h4>
             <p>One or two sentences: what you designed, why, and the main constraint or result.</p>
             <ul class="tags"><li>SolidWorks</li><li>Assembly</li><li>Drawings</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
         <article class="card">
-          <div class="thumb">Add image: images/cad-2.jpg</div>
+          <!-- Swap each .ph for: <img src="images/cad-2-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/cad-2-a.jpg</div><div class="ph">Image 2: images/cad-2-b.jpg</div><div class="ph">Image 3: images/cad-2-c.jpg</div></div></div>
           <div class="body">
             <h4>CAD project 2</h4>
             <p>One or two sentences: what you designed, why, and the main constraint or result.</p>
             <ul class="tags"><li>Fusion 360</li><li>Sheet metal</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
         <article class="card">
-          <div class="thumb">Add image: images/cad-3.jpg</div>
+          <!-- Swap each .ph for: <img src="images/cad-3-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/cad-3-a.jpg</div><div class="ph">Image 2: images/cad-3-b.jpg</div><div class="ph">Image 3: images/cad-3-c.jpg</div></div></div>
           <div class="body">
             <h4>CAD project 3</h4>
             <p>One or two sentences: what you designed, why, and the main constraint or result.</p>
             <ul class="tags"><li>SolidWorks</li><li>GD&amp;T</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
         <article class="card">
-          <div class="thumb">Add image: images/cad-4.jpg</div>
+          <!-- Swap each .ph for: <img src="images/cad-4-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/cad-4-a.jpg</div><div class="ph">Image 2: images/cad-4-b.jpg</div><div class="ph">Image 3: images/cad-4-c.jpg</div></div></div>
           <div class="body">
             <h4>CAD project 4</h4>
             <p>One or two sentences: what you designed, why, and the main constraint or result.</p>
             <ul class="tags"><li>Tool</li><li>Skill</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
       </div>
@@ -207,21 +263,54 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       <h3>FEA <span>Structural and thermal analysis</span></h3>
       <div class="grid">
         <article class="card">
-          <div class="thumb">Add image: images/fea-1.jpg</div>
+          <!-- Swap each .ph for: <img src="images/fea-1-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-1-a.jpg</div><div class="ph">Image 2: images/fea-1-b.jpg</div><div class="ph">Image 3: images/fea-1-c.jpg</div></div></div>
           <div class="body">
             <h4>FEA project 1</h4>
             <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
             <ul class="tags"><li>ANSYS</li><li>Static structural</li><li>Mesh study</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
         <article class="card">
-          <div class="thumb">Add image: images/fea-2.jpg</div>
+          <!-- Swap each .ph for: <img src="images/fea-2-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-2-a.jpg</div><div class="ph">Image 2: images/fea-2-b.jpg</div><div class="ph">Image 3: images/fea-2-c.jpg</div></div></div>
           <div class="body">
             <h4>FEA project 2</h4>
             <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
             <ul class="tags"><li>Abaqus</li><li>Fatigue</li></ul>
-            <a class="link" href="#">View project</a>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
+          </div>
+        </article>
+        <article class="card">
+          <!-- Swap each .ph for: <img src="images/fea-3-a.jpg" alt="Describe the image"> -->
+          <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-3-a.jpg</div><div class="ph">Image 2: images/fea-3-b.jpg</div><div class="ph">Image 3: images/fea-3-c.jpg</div></div></div>
+          <div class="body">
+            <h4>FEA project 3</h4>
+            <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
+            <ul class="tags"><li>ANSYS</li><li>Thermal</li></ul>
+            <button class="link" type="button" data-open>View project</button>
+            <div class="details" hidden>
+              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
+              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
+              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+            </div>
+
           </div>
         </article>
       </div>
@@ -265,8 +354,44 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 </main>
 
 <footer>
-  <div class="wrap">&copy; 2026 Suhail Nathoo</div>
+  <div class="wrap">&copy; 2026 Your Name</div>
 </footer>
 
+<dialog id="modal" aria-label="Project details">
+  <button class="m-close" type="button">Close</button>
+  <div id="modal-content"></div>
+</dialog>
+<script>
+const smooth=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function initSlider(s){
+  const t=s.querySelector('.slides'),n=t.children.length;
+  if(n<2)return;
+  const mk=(txt,label,cls)=>{const b=document.createElement('button');b.type='button';b.className='sbtn '+cls;b.textContent=txt;b.setAttribute('aria-label',label);return b};
+  const prev=mk('\u2039','Previous image','prev'),next=mk('\u203A','Next image','next');
+  const c=document.createElement('span');c.className='count';
+  const go=d=>t.scrollBy({left:d*t.clientWidth,behavior:smooth});
+  prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+  const upd=()=>{c.textContent=(Math.round(t.scrollLeft/t.clientWidth)+1)+' / '+n};
+  t.addEventListener('scroll',upd);upd();
+  s.append(prev,next,c);
+}
+document.querySelectorAll('.slider').forEach(initSlider);
+
+const modal=document.getElementById('modal'),box=document.getElementById('modal-content');
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{
+  const card=b.closest('.card'),body=document.createElement('div');
+  body.className='m-body';
+  body.append(card.querySelector('h4').cloneNode(true),card.querySelector('.tags').cloneNode(true));
+  const d=card.querySelector('.details');
+  if(d)[...d.children].forEach(e=>body.append(e.cloneNode(true)));
+  box.replaceChildren();
+  const sl=card.querySelector('.slider');
+  if(sl){const k=sl.cloneNode(true);k.querySelectorAll('.sbtn,.count').forEach(e=>e.remove());box.append(k);initSlider(k)}
+  box.append(body);
+  modal.showModal();
+}));
+modal.querySelector('.m-close').onclick=()=>modal.close();
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+</script>
 </body>
 </html>
