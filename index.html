@@ -325,14 +325,28 @@ body:has(dialog[open]){overflow:hidden}
           <!-- Swap each .ph for: <img src="images/fea-1-a.jpg" alt="Describe the image"> -->
           <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-1-a.jpg</div><div class="ph">Image 2: images/fea-1-b.jpg</div><div class="ph">Image 3: images/fea-1-c.jpg</div></div></div>
           <div class="body">
-            <h4>FEA project 1</h4>
-            <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
-            <ul class="tags"><li>ANSYS</li><li>Static structural</li><li>Mesh study</li></ul>
+            <h4>Formula E24 Chassis Analysis</h4>
+            <p>Revisited my Formula E24 chassis design, using ANSYS FEA to analyse stress and deformation beyond my original hand calculations.</p>
+            <ul class="tags"><li>ANSYS Mechanical</li><li>FEA</li><li>Structural Analysis</li><li>Stress & Deformation Analysis</li><li>Problem Solving</li></ul>
             <button class="link" type="button" data-open>View project</button>
             <div class="details" hidden>
-              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
-              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
-              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Overview</h5><p>During my Formula E24 project, I originally used hand calculations to analyse the structural strength of the race car chassis. After developing my skills in Finite Element Analysis (FEA), I decided to revisit the project and carry out a more detailed analysis using ANSYS.</p>
+              <p>The aim was to understand how the chassis responded to different loads and identify areas of high stress and deformation.</p>
+              <h5>Method</h5> <ul>
+                <li><b>CAD Preparation:</b> Prepared the original chassis design for FEA analysis.</li>
+                <li><b>Model Setup:</b> Imported the geometry into ANSYS and prepared the model for simulation.</li>
+                <li><b>Meshing:</b> Created a mesh across the chassis to allow the software to analyse its structural behaviour.</li>
+                <li><b>Loading & Constraints:</b> Applied the required loads and boundary conditions to represent the forces acting on the chassis.</li>
+                <li><b>FEA Analysis:</b> Ran simulations to investigate Equivalent (von Mises) Stress, Total Deformation, Maximum Principal Stress.</li>
+                <li><b>Results Review:</b> Reviewed the simulation results to identify areas of high stress and deformation and understand how the chassis responded to the applied loads.</li>
+              </ul>
+              <h5>Results</h5><p>The FEA showed that the pine wood chassis experienced relatively low overall deformation under the applied loading conditions.</p>
+              <p>The key findings were:</p>
+              <li><b>Equivalent (von Mises) Stress:</b> Maximum stress of 3.18 MPa, with an average of 0.082 MPa.</li>
+                <li><b>Maximum Principal Stress:</b> Maximum tensile stress of 1.74 MPa and minimum principal stress of -0.255 MPa, showing the areas experiencing tension and compression.</li>
+                <li><b>Total Deformation:</b> Maximum deformation of 0.00391 mm, with an average of 0.00176 mm, indicating very little movement across the chassis.</li>
+              <p>Overall, the results showed limited deformation in the chassis under the simulated loading conditions. The stress results also helped identify areas experiencing higher loading, which could be investigated further when reviewing the structural design.</p>
+              
               <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
             </div>
 
@@ -342,15 +356,27 @@ body:has(dialog[open]){overflow:hidden}
           <!-- Swap each .ph for: <img src="images/fea-2-a.jpg" alt="Describe the image"> -->
           <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-2-a.jpg</div><div class="ph">Image 2: images/fea-2-b.jpg</div><div class="ph">Image 3: images/fea-2-c.jpg</div></div></div>
           <div class="body">
-            <h4>FEA project 2</h4>
-            <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
-            <ul class="tags"><li>Abaqus</li><li>Fatigue</li></ul>
+            <h4>Prosthetic Hand Structural Analysis</h4>
+            <p>Used ANSYS FEA to test the strength of my 3D-printed ABS prosthetic hand under a simulated 10 kg load.</p>
+            <ul class="tags"><li>Ansys WorkBench</li><li>FEA</li><li>Structural Analysis</li><li>CAD</li><li>Stress & Strain</li></ul>
             <button class="link" type="button" data-open>View project</button>
             <div class="details" hidden>
-              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
-              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
-              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
-              <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
+              <h5>Overview</h5><p>After designing and building my prosthetic hand, I decided to revisit the project and carry out a structural analysis using ANSYS. The hand was 3D printed using ABS plastic, and I wanted to understand how well the design could withstand an applied load.</p>
+              <p>I applied a 10 kg load to the palm of the hand to investigate the stress, deformation and strain across the structure.</p>
+              <h5>Method</h5> <ul>
+                <li><b>CAD Preparation:</b> Prepared the original prosthetic hand CAD model for FEA.</li>
+                <li><b>Model Setup:</b> Imported the model into ANSYS and prepared the geometry for simulation.</li>
+                <li><b>Meshing:</b> Created a mesh across the hand to analyse its structural behaviour.</li>
+                <li><b>Loading & Constraints:</b> Applied a 10 kg load to the palm and set the required boundary conditions.</li>
+                <li><b>FEA Analysis:</b> Ran simulations to investigate Equivalent (von Mises) Stress, Total Deformation, Equivalent Elastic Strain.</li>
+                <li><b>Results Review:</b> Reviewed the results to identify areas experiencing the highest stress, strain and deformation.</li>
+              </ul>
+              <h5>Results</h5><p>The FEA showed that the prosthetic hand experienced relatively low deformation under the simulated 10 kg load.</p>
+              <p>The key findings were:</p>
+              <li><b>Equivalent (von Mises) Stress:</b> Maximum stress of 5.73 MPa, with an average of 0.137 MPa. This helped identify the areas experiencing the highest stress.</li>
+                <li><b>Equivalent Elastic Strain:</b> Maximum strain of 2.89 × 10⁻⁵ m/m, indicating relatively low elastic strain across the structure.</li>
+                <li><b>Total Deformation:</b> Maximum deformation of 0.00497 mm, with an average of 0.00217 mm, showing very little movement under the applied load.</li>
+              <p>Overall, the results provided a better understanding of how the prosthetic hand responded to loading and highlighted areas that could be investigated further to improve the design.</p>
             </div>
 
           </div>
@@ -359,14 +385,26 @@ body:has(dialog[open]){overflow:hidden}
           <!-- Swap each .ph for: <img src="images/fea-3-a.jpg" alt="Describe the image"> -->
           <div class="slider"><div class="slides"><div class="ph">Image 1: images/fea-3-a.jpg</div><div class="ph">Image 2: images/fea-3-b.jpg</div><div class="ph">Image 3: images/fea-3-c.jpg</div></div></div>
           <div class="body">
-            <h4>FEA project 3</h4>
-            <p>What you analysed, the loads and boundary conditions, and what the results told you.</p>
-            <ul class="tags"><li>ANSYS</li><li>Thermal</li></ul>
+            <h4>Formula 1 Front Wing Structural Analysis</h4>
+            <p>Used ANSYS FEA to analyse an F1 front wing, investigating its structural strength, deformation and ability to withstand aerodynamic downforce.</p>
+            <ul class="tags"><li>ANSYS</li><li>FEA</li><li>Aerodynamic Loading</li><li>Stress & Deformation</li><li>Engineering Design</li></ul>
             <button class="link" type="button" data-open>View project</button>
             <div class="details" hidden>
-              <h5>Overview</h5><p>What was the brief or problem, and who or what was it for?</p>
-              <h5>Method</h5><p>The steps you took, the tools you used and key decisions.</p>
-              <h5>Results</h5><p>What you found or made, with numbers where you can.</p>
+              <h5>Overview</h5><p>The aim of this project was to use Finite Element Analysis (FEA) to investigate the structural performance of a Formula 1 front wing under aerodynamic loading.</p>
+              <p>I wanted to understand how the wing responds to downforce, how the flaps handle the applied pressure and where the weaker areas of the design are. The analysis focused on the wing's rigidity and its ability to maintain its shape under load.</p>
+              <h5>Method</h5> <ul>
+                <li><b>CAD Preparation:</b> Prepared the F1 front wing model for structural analysis in ANSYS.</li>
+                <li><b>Model Setup:</b> Imported the geometry and prepared the model for simulation.</li>
+                <li><b>Meshing:</b> Created a mesh across the wing to investigate its structural behaviour.</li>
+                <li><b>Loading & Constraints:</b> Applied the required aerodynamic loading and boundary conditions to represent the forces acting on the wing.</li>
+                <li><b>FEA Analysis:</b> Ran simulations to investigate Equivalent (von Mises) Stress, Total Deformation.</li>
+                <li><b>Results Review:</b> Examined the stress distribution and deformation across the wing, focusing on the flaps and areas experiencing higher loads.</li>
+              </ul>
+              <h5>Results</h5><p>The FEA provided an insight into how the front wing responds to aerodynamic loading and highlighted areas experiencing higher stress and deformation.</p>
+              <p>The key findings were:</p>
+              <li><b>Equivalent (von Mises) Stress:</b> Maximum stress of 76.9 MPa, with an average of 0.995 MPa. The results helped identify areas experiencing higher stress, which could be potential weak points in the design.</li>
+                <li><b>Total Deformation:</b> Maximum deformation of 1.45 mm, with an average of 0.443 mm. This showed how much the wing moved under the applied loading conditions.</li>
+              <p>Overall, the analysis helped me understand how aerodynamic forces affect the front wing's structural performance, particularly how the flaps respond to pressure and where additional stiffness or design improvements may be needed.</p>
               <h5>Links</h5><p><a href="#">GitHub repo</a> &nbsp; <a href="#">Full report (PDF)</a></p>
             </div>
 
