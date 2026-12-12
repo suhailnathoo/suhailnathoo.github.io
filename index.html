@@ -129,6 +129,15 @@ body:has(dialog[open]){overflow:hidden}
 .m-body ul:not(.tags){margin:0 0 1em;padding-left:1.2em}
 .m-body ul:not(.tags) li{margin-bottom:.5em;color:var(--muted);text-align:justify}
 .m-body li b{color:var(--ink)}
+.entry{display:grid;grid-template-columns:170px 1fr;gap:8px 28px;padding:20px 0;border-top:1px solid var(--line)}
+.entry:first-of-type{margin-top:20px}
+.entry .when{color:var(--muted);font-weight:500}
+.entry h3{font-size:1.5rem}
+.entry .where{color:var(--accent);font-weight:600;margin:2px 0 10px}
+.entry ul{margin:0;padding-left:1.2em;color:var(--muted)}
+.entry li{margin-bottom:.4em}
+.entry li b{color:var(--ink)}
+@media (max-width:760px){.entry{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -138,6 +147,8 @@ body:has(dialog[open]){overflow:hidden}
     <a class="logo" href="#top">Suhail Nathoo</a>
     <nav aria-label="Main"><ul>
       <li><a href="#profile">Profile</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -181,6 +192,48 @@ body:has(dialog[open]){overflow:hidden}
         <li><small>Experience</small>Undergraduate Manufacturing Engineer for BMW GROUP (June 2024 - June 2025)</li>
         <li><small>Interests</small>Design, Manufacturing, Maintenance, Prototyping, Testing, Problem Solving</li>
       </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="when">20XX &ndash; 2026</div>
+      <div>
+        <h3>BEng Mechanical Engineering</h3>
+        <div class="where">Aston University, Birmingham</div>
+        <ul>
+          <li><b>Grade:</b> First Class Honours</li>
+          <li><b>Final-year project:</b> Modelling the feasibility of a smaller EV battery for lighter weight and faster charging</li>
+          <li><b>Key modules:</b> Add your key modules here</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">20XX &ndash; 20XX</div>
+      <div>
+        <h3>A-Levels (or equivalent)</h3>
+        <div class="where">Your College, City</div>
+        <ul>
+          <li><b>Subjects:</b> Add your subjects and grades here</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="when">Jun 2024 &ndash; Jun 2025</div>
+      <div>
+        <h3>Undergraduate Manufacturing Engineer</h3>
+        <div class="where">BMW Group</div>
+        <ul>
+          <li><b>Responsibility:</b> Add what you were responsible for in the manufacturing environment.</li>
+          <li><b>Improvement:</b> Add a process or problem you improved, and the result.</li>
+          <li><b>Teamwork:</b> Add who you worked with and your role in the team.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
