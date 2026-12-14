@@ -540,6 +540,15 @@ document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',(
 }));
 modal.querySelector('.m-close').onclick=()=>modal.close();
 modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+const navEl=document.querySelector('.nav'),menuBtn=document.getElementById('menu-btn');
+menuBtn.addEventListener('click',()=>{
+  const open=navEl.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded',open);
+});
+document.querySelectorAll('.nav ul a').forEach(a=>a.addEventListener('click',()=>{
+  navEl.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded','false');
+}));
 </script>
 </body>
 </html>
