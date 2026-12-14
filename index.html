@@ -138,6 +138,15 @@ body:has(dialog[open]){overflow:hidden}
 .entry li{margin-bottom:.4em}
 .entry li b{color:var(--ink)}
 @media (max-width:760px){.entry{grid-template-columns:1fr}}
+.menu-btn{display:none}
+@media (max-width:760px){
+  .menu-btn{display:block;background:none;border:2px solid var(--ink);color:var(--ink);padding:6px 14px;font:600 1rem var(--body);cursor:pointer}
+  .menu-btn:hover{background:var(--ink);color:var(--paper)}
+  .nav nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);padding:0 24px 8px}
+  .nav.open nav{display:block}
+  .nav ul{flex-direction:column;gap:0}
+  .nav ul a{display:block;padding:14px 0;border-top:1px solid var(--line)}
+}
 </style>
 </head>
 <body>
@@ -145,7 +154,7 @@ body:has(dialog[open]){overflow:hidden}
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top">Suhail Nathoo</a>
-    <nav aria-label="Main"><ul>
+    <nav aria-label="Main"><ul id="site-menu">
       <li><a href="#profile">Profile</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -153,6 +162,7 @@ body:has(dialog[open]){overflow:hidden}
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul></nav>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
   </div>
 </header>
 
