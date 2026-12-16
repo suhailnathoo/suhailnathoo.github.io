@@ -382,22 +382,28 @@ body:has(dialog[open]){overflow:hidden}
             <ul class="tags"><li>ANSYS Mechanical</li><li>FEA</li><li>Structural Analysis</li><li>Stress & Deformation Analysis</li><li>Problem Solving</li></ul>
             <button class="link" type="button" data-open>View project</button>
             <div class="details" hidden>
-              <h5>Overview</h5><p>During my Formula E24 project, I originally used hand calculations to analyse the structural strength of the race car chassis. After developing my skills in Finite Element Analysis (FEA), I decided to revisit the project and carry out a more detailed analysis using ANSYS.</p>
-              <p>The aim was to understand how the chassis responded to different loads and identify areas of high stress and deformation.</p>
+              <h5>Overview</h5><p>During my Formula E24 project, I originally assessed the chassis strength using hand calculations. At the time, I calculated the forces and stresses separately at different points using a 2D approach. After learning Finite Element Analysis (FEA), I decided to revisit the project using ANSYS to see how the results compared and what additional information I could gain.</p>
+              <p>The chassis was made from 30 × 30 mm pine wood beams. I wanted to investigate how it responded to the applied forces, identify areas of higher stress and understand how much the structure would deform under loading.</p>
               <h5>Method</h5> <ul>
                 <li><b>CAD Preparation:</b> Prepared the original chassis design for FEA analysis.</li>
                 <li><b>Model Setup:</b> Imported the geometry into ANSYS and prepared the model for simulation.</li>
                 <li><b>Meshing:</b> Created a mesh across the chassis to allow the software to analyse its structural behaviour.</li>
-                <li><b>Loading & Constraints:</b> Applied the required loads and boundary conditions to represent the forces acting on the chassis.</li>
+                <li><b>Loading & Constraints:</b> Applied the forces and fixed supports to the chassis. The loading values were based on the original hand calculations, as shown in Image 5.</li>
                 <li><b>FEA Analysis:</b> Ran simulations to investigate Equivalent (von Mises) Stress, Total Deformation, Maximum Principal Stress.</li>
-                <li><b>Results Review:</b> Reviewed the simulation results to identify areas of high stress and deformation and understand how the chassis responded to the applied loads.</li>
+                <li><b>Results Review:</b> Compared the ANSYS results against my original hand calculations to understand the differences between the two approaches.</li>
               </ul>
-              <h5>Results</h5><p>The FEA showed that the pine wood chassis experienced relatively low overall deformation under the applied loading conditions.</p>
-              <p>The key findings were:</p>
+              <h5>Results</h5><p>One of the main objectives was to compare the original hand calculations with the ANSYS results. The two methods showed similar trends, with areas that experienced higher forces in the hand calculations also showing higher stress in the simulation. Likewise, areas with lower calculated forces generally showed lower stress in ANSYS.</p>
+              <p>However, the results were not identical. My original calculations were based on a 2D approach, with each point analysed separately. ANSYS provided a more complete 3D analysis, allowing me to see how stresses were distributed throughout the entire chassis rather than looking at individual points in isolation.</p>
+              <p>Stress Analysis:</p>
               <ul><li><b>Equivalent (von Mises) Stress:</b> Maximum stress of 3.18 MPa, with an average of 0.082 MPa.</li>
                 <li><b>Maximum Principal Stress:</b> Maximum tensile stress of 1.74 MPa and minimum principal stress of -0.255 MPa, showing the areas experiencing tension and compression.</li>
-                <li><b>Total Deformation:</b> Maximum deformation of 0.00391 mm, with an average of 0.00176 mm, indicating very little movement across the chassis.</li>
-              <p>Overall, the results showed limited deformation in the chassis under the simulated loading conditions. The stress results also helped identify areas experiencing higher loading, which could be investigated further when reviewing the structural design.</p></ul>
+                <p>The maximum von Mises stress of 3.18 MPa was considerably below typical pine wood strength values. More importantly, the average stress across the chassis was much lower at approximately 0.083 MPa. This showed that although some localised areas experienced higher stress, the majority of the structure was under relatively low stress.</p>
+                <p>Deformation Analysis:</p>
+                <li><b>Maximum Deformation:</b> 3.91 × 10⁻⁶ m (0.00391 mm).</li>
+                <li><b>Average Deformation:</b> 1.76 × 10⁻⁶ m (0.00176 mm).</li>
+                <p>The maximum deformation was extremely small, with the chassis showing very little movement under the applied loading conditions.</p>
+                <p>An important advantage of using FEA was being able to investigate deformation, something I had not been able to calculate during the original project using my hand calculations. This gave me a much better understanding of not just the stresses within the chassis, but also how much the structure would move under load.</p>
+              <p>Overall, revisiting this project allowed me to compare traditional hand calculations with FEA and understand the advantages of using both methods. While the hand calculations provided a useful starting point, ANSYS gave me a much more detailed view of the stress distribution and structural deformation across the entire chassis.</p></ul>
               
             </div>
 
