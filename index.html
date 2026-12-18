@@ -443,7 +443,7 @@ body:has(dialog[open]){overflow:hidden}
           <div class="slider"><div class="slides"><img src="Pictures/fea-3-a.jpg"><img src="Pictures/fea-3-b.jpg"><img src="Pictures/fea-3-c.png"></div></div>
           <div class="body">
             <h4>Formula 1 Front Wing Structural Analysis</h4>
-            <p>Used ANSYS FEA to analyse an F1 front wing, investigating its structural strength, deformation and ability to withstand aerodynamic downforce.</p>
+            <p>An FEA study of a Formula 1 front wing, investigating stress distribution, structural rigidity and deformation under simulated aerodynamic loading.</p>
             <ul class="tags"><li>ANSYS</li><li>FEA</li><li>Aerodynamic Loading</li><li>Stress & Deformation</li><li>Engineering Design</li></ul>
             <button class="link" type="button" data-open>View project</button>
             <div class="details" hidden>
@@ -457,11 +457,13 @@ body:has(dialog[open]){overflow:hidden}
                 <li><b>FEA Analysis:</b> Ran simulations to investigate Equivalent (von Mises) Stress, Total Deformation.</li>
                 <li><b>Results Review:</b> Examined the stress distribution and deformation across the wing, focusing on the flaps and areas experiencing higher loads.</li>
               </ul>
-              <h5>Results</h5><p>The FEA provided an insight into how the front wing responds to aerodynamic loading and highlighted areas experiencing higher stress and deformation.</p>
+              <h5>Results</h5><p>The analysis provided a better understanding of how the front wing responds to aerodynamic loading, particularly around the flaps and areas experiencing higher stress.</p>
               <p>The key findings were:</p>
-              <ul><li><b>Equivalent (von Mises) Stress:</b> Maximum stress of 76.9 MPa, with an average of 0.995 MPa. The results helped identify areas experiencing higher stress, which could be potential weak points in the design.</li>
-                <li><b>Total Deformation:</b> Maximum deformation of 1.45 mm, with an average of 0.443 mm. This showed how much the wing moved under the applied loading conditions.</li>
-              <p>Overall, the analysis helped me understand how aerodynamic forces affect the front wing's structural performance, particularly how the flaps respond to pressure and where additional stiffness or design improvements may be needed.</p></ul>
+              <ul><li><b>Equivalent (von Mises) Stress:</b> The maximum stress reached 76.9 MPa, with an average of 0.995 MPa. This highlighted localised areas experiencing higher stress. Carbon-fibre composites used in F1 wings can have high tensile strength, with some published carbon/epoxy laminate data showing strengths of several hundred MPa. This suggests the stress level is not necessarily excessive, although a direct comparison would require the actual carbon-fibre layup and material properties used in the wing.</li>
+                <li><b>Total Deformation:</b> The maximum deformation was 1.45 mm, with an average of 0.443 mm. This showed that the wing experienced some movement under the applied load. For an F1 front wing, controlling this deformation is important as changes in wing shape can affect aerodynamic performance and downforce.</li>
+                <p>Effect of Vehicle Speed:</p>
+                <p>An important consideration is how the loading would change with vehicle speed. Aerodynamic forces increase approximately with the square of speed. This means that doubling the vehicle speed would produce around four times the aerodynamic load, assuming the same aerodynamic conditions. Under a linear static analysis, this would also mean approximately four times the stress and deformation.</p>
+                <p>Overall, the analysis helped me understand the relationship between aerodynamic loading and structural performance. It highlighted areas of higher stress and showed how the wing could deform under load. It also gave me a better understanding of why material selection and structural rigidity are so important in F1 aerodynamic design.</p></ul>
             
             </div>
 
